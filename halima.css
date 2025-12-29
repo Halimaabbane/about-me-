@@ -1,0 +1,17 @@
+body{
+    background-color: #ffedf0;
+}
+.form{ display: flex;
+    gap: 20px;
+    justify-content: center;
+
+}
+.h1{ width: 400px;
+    height: 200px;
+    background-color:rgba(255, 0, 115, 0.125) ;
+    border: 20px rgb(255, 0, 153);
+    border-radius: 20px;
+    padding-left: 5%;
+
+}
+
